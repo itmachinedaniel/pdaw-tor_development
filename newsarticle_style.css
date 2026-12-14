@@ -196,9 +196,11 @@ div#logointrod {
     gap: 20px;
 }
 
-div#logointrod p#fazefanlabs {
+div#logointrod a#fazefanlabs {
     font-size: 18px;
     font-weight: 500;
+    text-decoration: none;
+    color: black;
 }
 
 div#logointrod p#fazeup {
@@ -248,7 +250,6 @@ label.burger-menu span {
     height: 3px;
     background-color: white;
     border-radius: 5px;
-
 }
 
 input#headersearch {
@@ -263,8 +264,9 @@ input#headersearch {
     
 }
 
-div#hdr123 p {
+div#hdr123 a {
     color: white;
+    text-decoration: none;
 }
 
 div#hdr124 {
@@ -351,7 +353,7 @@ div#menu_toggle_s_othersettings a {
 
 section#hero1 {
     width: 864px;
-    height: 2000px;
+    height: auto;
     margin: 0 auto;
 }
 
